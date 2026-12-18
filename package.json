@@ -1,0 +1,13 @@
+{
+    "name": "consentcheck-privacy-auditor-site",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "Standalone neo-brutalist SEO website for the Website Privacy, Cookie, GDPR Auditor & DPDP Auditor Apify Actor.",
+    "scripts": {
+        "build": "node scripts/build.mjs",
+        "preview": "npx serve dist"
+    },
+    "engines": {
+        "node": ">=20.0.0"
+    }
+}
