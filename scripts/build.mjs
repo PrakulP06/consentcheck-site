@@ -10,7 +10,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
 const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
 const DIST_DIR = path.join(ROOT_DIR, 'dist');
-const SITE_BASE_URL = (process.env.SITE_URL || 'https://consentcheck.pages.dev').replace(/\/$/, '');
+const SITE_BASE_URL = (process.env.SITE_URL || 'https://consentcheck-site.prashantprakul6.workers.dev').replace(/\/$/, '');
 
 function buildSoftwareSchema(name, description, url, inLanguage) {
     return {

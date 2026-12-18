@@ -83,6 +83,7 @@ export function renderLayout({
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>${escapeHtml(title)}</title>
     <meta name="description" content="${escapeHtml(description)}" />
+    <meta name="google-site-verification" content="aV0EwgEmQ38-G4EQCnNhoUti7R6T5PRNmtLakcjSJyg" />
     <link rel="canonical" href="${escapeHtml(canonicalUrl)}" />
     ${hreflangLinks}
     <meta property="og:type" content="website" />
@@ -92,7 +93,7 @@ export function renderLayout({
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans+Tamil:wght@400;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans+Tamil:wght@400;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="${assetBase}styles.css" />
     ${jsonLdScripts}
 </head>
